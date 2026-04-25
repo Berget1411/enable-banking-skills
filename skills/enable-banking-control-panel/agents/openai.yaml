@@ -1,0 +1,4 @@
+interface:
+  display_name: "Enable Banking Control Panel"
+  short_description: "Manage Enable Banking applications"
+  default_prompt: "Use $enable-banking-control-panel to register, activate, inspect, or troubleshoot an Enable Banking application in the Control Panel."

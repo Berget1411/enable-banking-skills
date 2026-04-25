@@ -1,0 +1,4 @@
+interface:
+  display_name: "Enable Banking FAQ Best Practices"
+  short_description: "Apply Enable Banking FAQ guidance"
+  default_prompt: "Use $enable-banking-faq-best-practices to answer Enable Banking API edge cases and implementation best practices."

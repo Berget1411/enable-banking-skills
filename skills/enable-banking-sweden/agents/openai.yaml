@@ -1,0 +1,4 @@
+interface:
+  display_name: "Enable Banking Sweden"
+  short_description: "Handle Swedish open banking specifics"
+  default_prompt: "Use $enable-banking-sweden to handle Swedish Enable Banking ASPSP, BankID, Bankgirot, or payment-specific behavior."

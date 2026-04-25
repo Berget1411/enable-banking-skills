@@ -1,0 +1,4 @@
+interface:
+  display_name: "Enable Banking UI Widgets"
+  short_description: "Embed Enable Banking web widgets"
+  default_prompt: "Use $enable-banking-ui-widgets to embed an Enable Banking consent, ASPSP list, or auth flow widget."

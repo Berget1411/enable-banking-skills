@@ -1,0 +1,4 @@
+interface:
+  display_name: "Enable Banking Quick Start"
+  short_description: "Start with Enable Banking API"
+  default_prompt: "Use $enable-banking-quick-start to set up a first Enable Banking sandbox app, JWT, AIS flow, or payment flow."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Enable Banking Sandbox"
+  short_description: "Use Enable Banking sandbox ASPSPs"
+  default_prompt: "Use $enable-banking-sandbox to test an Enable Banking sandbox authorization or payment flow."

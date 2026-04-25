@@ -1,0 +1,4 @@
+interface:
+  display_name: "Enable Banking API"
+  short_description: "Build Enable Banking API integrations"
+  default_prompt: "Use $enable-banking-api to implement an Enable Banking AIS or PIS integration."
